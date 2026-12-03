@@ -48,9 +48,24 @@ void least_multiple() {
     (void)lcm;
 }
 
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
 extern "C" int frost_prism();
-extern "C" void subtle_meadow();
-extern "C" void lucid_hollow();
+extern "C" void placid_summit();
+extern "C" void misty_bridge();
+extern "C" void placid_lantern();
 
 int main() {
     factorial_sum();
@@ -59,7 +74,10 @@ int main() {
     is_even();
     gcd_triple();
     least_multiple();
-    subtle_meadow();
-    lucid_hollow();
+    collect_triples();
+    product_range();
+    placid_summit();
+    misty_bridge();
+    placid_lantern();
     return frost_prism();
 }
