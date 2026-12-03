@@ -21,21 +21,6 @@ void square_value() {
     (void)square;
 }
 
-void is_even() {
-    int n = 256;
-    bool even = (n % 2 == 0);
-    (void)even;
-}
-
-void gcd_triple() {
-    int a = 24, b = 36, c = 60;
-    int g = a;
-    for (int d = g; d >= 1; --d) {
-        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
-    }
-    (void)g;
-}
-
 void least_multiple() {
     int a = 6, b = 8;
     int x = a, y = b;
@@ -63,21 +48,19 @@ void product_range() {
 }
 
 extern "C" int frost_prism();
-extern "C" void placid_summit();
-extern "C" void misty_bridge();
-extern "C" void placid_lantern();
+extern "C" void lunar_spruce();
+extern "C" void gentle_fjord();
+extern "C" void brisk_summit();
 
 int main() {
     factorial_sum();
     integer_power();
     square_value();
-    is_even();
-    gcd_triple();
     least_multiple();
     collect_triples();
     product_range();
-    placid_summit();
-    misty_bridge();
-    placid_lantern();
+    lunar_spruce();
+    gentle_fjord();
+    brisk_summit();
     return frost_prism();
 }
