@@ -27,16 +27,39 @@ void is_even() {
     (void)even;
 }
 
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
 extern "C" int frost_prism();
-extern "C" void vivid_fjord();
-extern "C" void sable_bridge();
+extern "C" void subtle_meadow();
+extern "C" void lucid_hollow();
 
 int main() {
     factorial_sum();
     integer_power();
     square_value();
     is_even();
-    vivid_fjord();
-    sable_bridge();
+    gcd_triple();
+    least_multiple();
+    subtle_meadow();
+    lucid_hollow();
     return frost_prism();
 }
